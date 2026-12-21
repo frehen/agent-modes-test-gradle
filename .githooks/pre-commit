@@ -1,0 +1,3 @@
+#!/bin/sh
+# Fast checks only: the full check is `./gradlew check`.
+exec ./gradlew --quiet compileJava compileTestJava
